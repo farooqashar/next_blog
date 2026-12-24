@@ -2,7 +2,6 @@ import Head from 'next/head'
 import Link from 'next/link'
 
 import Layout from '../components/layout.js'
-import siteTitle from '../components/title.js'
 import { getSortedPostsData } from '../lib/posts'
 import Date from '../components/date'
 import utilStyles from '../styles/utils.module.css'
@@ -24,7 +23,7 @@ export default function Home({ postsData }) {
           {postsData.map(({ id, date, title }) => (
           <li className={utilStyles.listItem} key={id}>
             <Link href={`/posts/${id}`}>
-              <a>{title}</a>
+              {title}
             </Link>
             <br />
             <small className={utilStyles.lightText}>
