@@ -14,7 +14,8 @@ Live site: https://next-blog-self.vercel.app/
 
 ## Tech stack
 
-- Next.js 11, React 17
+- Next.js 16, React 19
+- Node.js 24
 - gray-matter, remark, remark-html, date-fns
 - CSS Modules
 - Hosted on Vercel
